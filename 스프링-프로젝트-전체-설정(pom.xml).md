@@ -1,4 +1,4 @@
-적용 항목
+### 적용 항목
 - Java 11
 - Spring Framework 5.0.7
 - log4j 1.2.17
@@ -14,6 +14,7 @@
 - log4jdbc.log4j2 1.16
 
 
+### pom.xml
 ``` xml
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
